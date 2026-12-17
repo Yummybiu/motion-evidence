@@ -1,0 +1,26 @@
+[
+  {
+    "policy": "full",
+    "sequences": 170,
+    "frames": 20161,
+    "detector_calls": 20161,
+    "pose_persons_logged": 73266,
+    "pose_batches_logged": 18406
+  },
+  {
+    "policy": "fixed_stride",
+    "sequences": 170,
+    "frames": 20161,
+    "detector_calls": 7241,
+    "pose_persons_logged": 24963,
+    "pose_batches_logged": 6339
+  },
+  {
+    "policy": "adaptive",
+    "sequences": 170,
+    "frames": 20161,
+    "detector_calls": 1829,
+    "pose_persons_logged": 60031,
+    "pose_batches_logged": 18680
+  }
+]
